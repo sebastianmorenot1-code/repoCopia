@@ -1,6 +1,6 @@
 # Proyecto para probar el Fork
-
 ----
+Modificacion mal hechac por Juan Sebastian Moreno Panana 
 ## Comentarios de la práctica 2
 <!-- A partir de aquí (esta línea no se muestra) -->
 
@@ -33,6 +33,7 @@ Modificacion Bien hecha por TroyPineda
 Modificación BIEN hecha por Nerea De La Torre Martin
 
 Y aquí venía lo de Justine, pero no se ha podido añadir
+
 
 ## Comentarios de la práctica 3:
 <!-- A partir de aquí (esta línea no se muestra) -->
